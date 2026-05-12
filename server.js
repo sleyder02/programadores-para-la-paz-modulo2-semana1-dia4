@@ -101,7 +101,7 @@ app.post("/api/propuestas", (req, res) => {
   guardarPropuestas(propuestas)
 
   res.status(201).json({
-    mensaje: "Gracias. Tu propuesta fue recibida, guardada y queda pendiente de revisión editorial responsable.",
+    mensaje: "Tu propuesta ha sido recibida correctamente y quedó registrada para evaluación y revisión del equipo encargado.",
     propuesta: nuevaPropuesta
   })
 })

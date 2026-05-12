@@ -8,48 +8,57 @@ Responde con tus propias palabras.
 
 1. ¿Qué es una API?
 
-Respuesta:
+Respuesta:la API, forma organizada para que una pagina web y un servidor se comuniquen organiza rutas para que la pagina haga la solicitud(cliente), la api la recibe y la envia la servidor.
+
 
 2. ¿Por qué se dice que una API permite comunicación entre cliente y servidor?
 
-Respuesta:
+Respuesta:Porque una API actúa como un puente entre el cliente y el servidor.
+El cliente (frontend) envía una solicitud y la API la recibe, la procesa en el servidor y devuelve una respuesta con datos o resultados.
 
 3. ¿Qué hace la ruta GET /api/propuestas?
 
-Respuesta:
+Respuesta:obtine repuesta
 
 4. ¿Qué hace la ruta POST /api/propuestas?
 
-Respuesta:
+Respuesta:envia
 
 5. ¿Qué hace express.json() en esta práctica?
 
-Respuesta:
+Respuesta:facilita la creación de servidores y aplicaciones web usando Node.js
 
 6. ¿Qué hace JSON.stringify?
 
-Respuesta:
+Respuesta:JSON.stringify() convierte un objeto de JavaScript en texto JSON.
+
+Se usa mucho cuando quieremos enviar datos al servidor mediante fetch().
 
 7. ¿Qué hace JSON.parse?
 
-Respuesta:
+Respuesta:JSON.parse() hace lo contrario de JSON.stringify().
+
+Convierte un texto JSON en un objeto de JavaScript.
 
 8. ¿Qué hace fs.readFileSync?
 
-Respuesta:
+Respuesta:fs.readFileSync() sirve para leer archivos en Node.js de forma síncrona.
+Síncrona” significa que el programa espera hasta terminar de leer el archivo antes de continuar.
 
 9. ¿Qué hace fs.writeFileSync?
 
-Respuesta:
+Respuesta: fs.writeFileSync() sirve para escribir o guardar archivos en Node.js de forma síncrona.
+Si el archivo no existe, lo crea.
+Si existe, reemplaza su contenido.
 
 10. ¿Por qué este ejercicio todavía no es una base de datos?
 
-Respuesta:
+Respuesta: porque lo estamos manejando tipo texto
 
 11. ¿Qué significa validar campos antes de guardar una propuesta?
 
-Respuesta:
+Respuesta:significa verificar que la información enviada esté correcta, completa y tenga sentido antes de almacenarla en el servidor o base de datos.
 
 12. ¿Por qué una API comunitaria debe responder con mensajes claros cuando falta información?
 
-Respuesta:
+Respuesta: porque se conviete en desinformacion o informacion no verificada y publicada.

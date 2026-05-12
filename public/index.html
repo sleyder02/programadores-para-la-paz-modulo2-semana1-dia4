@@ -4,13 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Formulario Comunitario</title>
+  <style>
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    
+    body {
+      background-color: #e6f0f076;
+      century-gothic: Arial, sans-serif;
+      margin: 100px;
+    }
+    main {
+      max-width: 800px;
+    }
+    h1 {
+      color: #75aae2;
+    }
+    p {
+      color: #000000;
+    }
+    label {
+      color: #000000;
+    }
+  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="container">
   <main>
     <h1>Formulario comunitario de propuestas</h1>
 
     <p>
-      Esta página permite consultar propuestas guardadas en JSON y enviar una nueva propuesta al servidor.
+      Conecta con tu comunidad, consulta información importante y comparte nuevas propuestas para construir soluciones juntos.
     </p>
 
     <section>
@@ -85,7 +113,7 @@
       </p>
     </section>
   </main>
-
+</div>
   <script src="app.js"></script>
 </body>
 </html>
